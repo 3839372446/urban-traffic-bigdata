@@ -1,0 +1,48 @@
+{
+  "quality": {
+    "raw_rows": 967680,
+    "clean_rows": 938799,
+    "rejected_total": 28881,
+    "rejected_by_rule": {
+      "R1_empty_field": 4837,
+      "R2_invalid_timestamp": 4837,
+      "R3_unknown_road": 4837,
+      "R4_invalid_direction": 4837,
+      "R5_out_of_range": 4836,
+      "R6_duplicate_id": 4697
+    },
+    "keep_rate": 0.970154,
+    "sensor_count": 48,
+    "expected_minutes_per_sensor": 20160,
+    "min_sensor_coverage": 19500,
+    "max_sensor_coverage": 19612
+  },
+  "dual_path_comparison": {
+    "cells": 576,
+    "max_flow_diff": 0,
+    "max_speed_diff": 0.0,
+    "mismatch_count": 0,
+    "mismatches": [],
+    "passed": true
+  },
+  "peak_summary": {
+    "total_pairs": 24,
+    "passed": 24,
+    "failed": 0,
+    "max_relative_error": 0.01299,
+    "error_threshold": 0.05,
+    "avg_samples_per_cell": 1629.9,
+    "max_dual_path_diff": 0,
+    "oversaturated": 2,
+    "near_saturated": 0
+  },
+  "timings_seconds": {
+    "数据生成": 24.13645010000073,
+    "规则清洗": 33.874276600001394,
+    "流式聚合": 4.890833899999052,
+    "SQLite入库与聚合": 12.422165800000585,
+    "高峰核对": 0.002513000001272303,
+    "报告与样例输出": 0.0062890000008337665
+  },
+  "seed": 20261012
+}

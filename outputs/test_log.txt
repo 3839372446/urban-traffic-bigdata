@@ -1,0 +1,35 @@
+test_dual_path_consistency (test_analytics.AnalyticsTest.test_dual_path_consistency) ... ok
+test_peak_verification_all_pass (test_analytics.AnalyticsTest.test_peak_verification_all_pass) ... ok
+test_peak_verification_detects_failure (test_analytics.AnalyticsTest.test_peak_verification_detects_failure)
+人为篡改理论基准，验证核对逻辑能检出 FAIL（异常测试）。 ... ok
+test_slot_boundary (test_analytics.AnalyticsTest.test_slot_boundary) ... ok
+test_config_validation (test_cleaner.CleanerRulesTest.test_config_validation) ... ok
+test_missing_columns_and_empty_file (test_cleaner.CleanerRulesTest.test_missing_columns_and_empty_file) ... ok
+test_r1_empty_field (test_cleaner.CleanerRulesTest.test_r1_empty_field) ... ok
+test_r2_invalid_timestamp (test_cleaner.CleanerRulesTest.test_r2_invalid_timestamp) ... ok
+test_r3_unknown_road (test_cleaner.CleanerRulesTest.test_r3_unknown_road) ... ok
+test_r4_invalid_direction (test_cleaner.CleanerRulesTest.test_r4_invalid_direction) ... ok
+test_r5_out_of_range_and_boundaries (test_cleaner.CleanerRulesTest.test_r5_out_of_range_and_boundaries) ... ok
+test_r6_duplicate_id_in_file (test_cleaner.CleanerRulesTest.test_r6_duplicate_id_in_file) ... ok
+test_valid_row_passes (test_cleaner.CleanerRulesTest.test_valid_row_passes) ... ok
+test_end_to_end_quick (test_regression.RegressionTest.test_end_to_end_quick) ... ok
+test_seed_reproducibility (test_regression.RegressionTest.test_seed_reproducibility) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 16.505s
+
+OK
+[1/6] 生成合成数据 records=100,000 seed=20261012 dirty_ratio=0.03
+      原始 100,000 行，注入脏数据 2,985 行，耗时 2.48s
+[2/6] 规则清洗与质量评估
+      有效 97,034 行，剔除 2,966 行，保留率 97.03%，耗时 3.49s
+[3/6] 路径一：流式分块聚合（slot=60min）
+      统计单元 576，耗时 0.48s
+[4/6] 路径二：SQLite 入库与 SQL 聚合
+      入库 97,034 行，统计单元 576，耗时 1.25s
+[5/6] 双路径一致性与高峰核对
+      双路径差异 0，高峰核对 24/24 PASS，最大相对误差 4.21%，耗时 0.00s
+[6/6] 输出报告
+      报告输出至 C:\Users\as\AppData\Local\Temp\tmp5rmujaok\outputs（576 条时段统计，24 条高峰核对）
+总耗时 7.72s
+验收判定: PASS
