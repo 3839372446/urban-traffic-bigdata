@@ -1,0 +1,50 @@
+{
+  "project": {
+    "name": "urban-traffic-bigdata",
+    "version": "1.0.0",
+    "random_seed": 20261012
+  },
+  "data": {
+    "start_date": "2026-10-05",
+    "days": 14,
+    "records": 967680,
+    "dirty_ratio": 0.03,
+    "slot_minutes": 60,
+    "sample_records": 5000,
+    "sensors_per_direction": 2,
+    "chunk_size": 50000
+  },
+  "peaks": {
+    "am_window": [7, 9],
+    "pm_window": [17, 19],
+    "am_center": 8,
+    "pm_center": 18,
+    "weekend_factor": 0.82,
+    "rainy_factor": 0.85,
+    "noise_ratio": 0.18,
+    "max_relative_error": 0.05
+  },
+  "quality": {
+    "min_vehicle_count": 0,
+    "max_vehicle_count": 120,
+    "min_speed": 0.0,
+    "max_speed": 150.0,
+    "min_occupancy": 0.0,
+    "max_occupancy": 1.0,
+    "vehicle_types": ["small", "bus", "truck"]
+  },
+  "roads": [
+    {"road_id": "R01", "name": "人民大道",   "directions": ["东向", "西向"], "lanes": 4, "capacity_per_hour": 4200, "base_flow_hour": 2200, "am_peak_factor": 2.05, "pm_peak_factor": 2.25, "free_speed": 60},
+    {"road_id": "R02", "name": "解放路",     "directions": ["东向", "西向"], "lanes": 3, "capacity_per_hour": 3300, "base_flow_hour": 1800, "am_peak_factor": 1.90, "pm_peak_factor": 2.10, "free_speed": 50},
+    {"road_id": "R03", "name": "中山北路",   "directions": ["南向", "北向"], "lanes": 3, "capacity_per_hour": 3200, "base_flow_hour": 1700, "am_peak_factor": 1.85, "pm_peak_factor": 2.00, "free_speed": 48},
+    {"road_id": "R04", "name": "滨江快速路", "directions": ["东向", "西向"], "lanes": 4, "capacity_per_hour": 4800, "base_flow_hour": 3400, "am_peak_factor": 2.30, "pm_peak_factor": 2.45, "free_speed": 80},
+    {"road_id": "R05", "name": "学府路",     "directions": ["南向", "北向"], "lanes": 2, "capacity_per_hour": 2400, "base_flow_hour": 1250, "am_peak_factor": 1.75, "pm_peak_factor": 1.85, "free_speed": 45},
+    {"road_id": "R06", "name": "迎宾大道",   "directions": ["东向", "西向"], "lanes": 4, "capacity_per_hour": 4500, "base_flow_hour": 2300, "am_peak_factor": 2.10, "pm_peak_factor": 2.20, "free_speed": 70},
+    {"road_id": "R07", "name": "环城东路",   "directions": ["南向", "北向"], "lanes": 3, "capacity_per_hour": 3600, "base_flow_hour": 1950, "am_peak_factor": 1.95, "pm_peak_factor": 2.15, "free_speed": 60},
+    {"road_id": "R08", "name": "建设大道",   "directions": ["东向", "西向"], "lanes": 3, "capacity_per_hour": 3500, "base_flow_hour": 1850, "am_peak_factor": 2.00, "pm_peak_factor": 2.05, "free_speed": 55},
+    {"road_id": "R09", "name": "科技一路",   "directions": ["南向", "北向"], "lanes": 2, "capacity_per_hour": 2500, "base_flow_hour": 1350, "am_peak_factor": 2.15, "pm_peak_factor": 1.95, "free_speed": 50},
+    {"road_id": "R10", "name": "长虹大道",   "directions": ["东向", "西向"], "lanes": 4, "capacity_per_hour": 4000, "base_flow_hour": 2100, "am_peak_factor": 1.90, "pm_peak_factor": 2.20, "free_speed": 65},
+    {"road_id": "R11", "name": "站前路",     "directions": ["南向", "北向"], "lanes": 3, "capacity_per_hour": 3400, "base_flow_hour": 3200, "am_peak_factor": 2.35, "pm_peak_factor": 2.55, "free_speed": 45},
+    {"road_id": "R12", "name": "湖滨南路",   "directions": ["东向", "西向"], "lanes": 2, "capacity_per_hour": 2300, "base_flow_hour": 1150, "am_peak_factor": 1.70, "pm_peak_factor": 1.80, "free_speed": 50}
+  ]
+}

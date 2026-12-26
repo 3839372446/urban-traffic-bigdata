@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+# 大数据文件不入库，仅保留 data/sample/traffic_sample.csv 供复现与分享
+data/traffic_raw.csv
+data/traffic_clean.csv
+data/traffic.db
+data/ground_truth.json
+outputs/*.csv
+outputs/*.html
